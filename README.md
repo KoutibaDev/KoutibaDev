@@ -1,16 +1,20 @@
-## Hi there 👋
+# Salut ! Je suis Koutiba 👋
 
-<!--
-**KoutibaDev/KoutibaDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis un développeur Full-Stack, basé à Lomé, Togo.  
+Je suis passionné par la création de site web,d’applications web et de solutions qui simplifient la vie quotidienne et permettent d’apprendre constamment.
 
-Here are some ideas to get you started:
+## 💻 Compétences
+- Frontend : HTML, CSS, JavaScript, React  
+- Backend : Node.js, Express, MongoDB  
+- Autres : Git, GitHub, APIs, PWA  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projets en cours
+- PharmaGarde (PWA) – application pour localiser les pharmacies de garde (PWA)  
+- Portfolio web personnel  
+- Mini-projets JavaScript pour apprendre de nouvelles techniques  
+
+## 🌱 Actuellement
+- Création de projets complets de A à Z  
+
+## 📫 Contact
+- GitHub : [KoutibaDev](https://github.com/KoutibaDev)  
